@@ -620,3 +620,12 @@ code,.command-block { font-family:"Source Code Pro",Consolas,monospace; }
   height: clamp(72px, 10vw, 118px);
   padding: 8px;
 }
+
+@media (min-width: 821px) {
+  .hero.product-hero:has(.hero-wordmark) {
+    box-sizing: border-box;
+    min-height: calc(100svh - 67px);
+    display: grid;
+    align-items: center;
+  }
+}
