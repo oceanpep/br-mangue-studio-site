@@ -606,3 +606,17 @@ code,.command-block { font-family:"Source Code Pro",Consolas,monospace; }
 .software-citation { padding: 12px 16px; background: #f3f6f4; overflow-wrap: anywhere; }
 .project-credits .funding-title { margin-top: 36px; }
 #citation-status { margin-inline-start: 8px; font-size: .875rem; }
+
+.home-copy .hero-wordmark { margin: 10px 0 24px; }
+.hero-wordmark img { display: block; width: 100%; height: auto; }
+.home-branding .project-partners { margin-top: 0; }
+.home-branding .partner-logos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.home-branding .partner-logos img {
+  width: 100%;
+  height: clamp(72px, 10vw, 118px);
+  padding: 8px;
+}
