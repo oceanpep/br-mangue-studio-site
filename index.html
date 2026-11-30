@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400..700&amp;family=Source+Code+Pro:wght@400..600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2026-11-25c">
+  <link rel="stylesheet" href="styles.css?v=2026-11-30">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -32,7 +32,15 @@
         <div class="hero-actions"><a class="button primary" href="downloads.html">Download</a><a class="button secondary" href="https://github.com/oceanpep/br-mangue-studio/blob/main/docs/MODEL_DOCUMENTATION_EN.md" target="_blank" rel="noopener">Documentation</a></div>
         <p class="version-note">Version 1.4.11 · Windows 10/11 · Linux x86_64 · English and Brazilian Portuguese</p>
       </div>
-      <figure class="home-screenshot"><img src="assets/BR-MANGUE_STUDIO_preview_original.png" alt="BR-MANGUE Studio wordmark"><figcaption>BR-MANGUE Studio</figcaption></figure>
+      <div class="home-branding"><figure class="home-screenshot"><img src="assets/BR-MANGUE_STUDIO_preview_original.png" alt="BR-MANGUE Studio wordmark"><figcaption>BR-MANGUE Studio</figcaption></figure>
+        <div class="project-partners">
+          <p>Developed in collaboration with</p>
+          <div class="partner-logos">
+            <img src="assets/geotam.png" alt="GEOTAM — Laboratório de Geotecnologias e Ciências Ambientais">
+            <img src="assets/lama.jpg" alt="LAMA — Laboratório de Manguezais, UFMA">
+          </div>
+        </div>
+      </div>
     </div></section>
     <section class="section home-summary"><div class="container">
       <h2>From spatial data to annual maps.</h2>
@@ -43,7 +51,17 @@
         <article><h3>Results</h3><p>Review annual state maps, class transitions, trajectories, and run metadata.</p></article>
       </div>
     </div></section>
+    <section class="section project-credits"><div class="container">
+      <h2 id="citation">How to cite</h2>
+      <p>If you use BR-MANGUE Studio in your work, please credit the authors by citing the software.</p>
+      <p id="citation-text" class="software-citation">Sousa, F. M., Bezerra, D. da S., Costa, S. S., &amp; Santos, R. L. (2026). BR-MANGUE Studio (1.4.11) [Software]. Zenodo. <a href="https://doi.org/10.5281/zenodo.24595004">https://doi.org/10.5281/zenodo.24595004</a></p>
+      <button type="button" class="button secondary" id="copy-citation" data-success="Citation copied." data-fallback="Citation selected. Press Ctrl+C to copy.">Copy citation</button>
+      <span id="citation-status" role="status"></span>
+      <h2 class="funding-title">Acknowledgments</h2>
+      <p>The authors thank the Maranhão Research and Scientific and Technological Development Foundation (FAPEMA) for financial support (grant APP-00008/25) and the National Council for Scientific and Technological Development (CNPq) for the Research Productivity Fellowship (grant 305336/2025-8). This work was supported by the Coordination for the Improvement of Higher Education Personnel, Brazil (CAPES), Finance Code 001.</p>
+    </div></section>
   </main>
-  <footer class="site-footer"><div class="container footer-wrap"><span>BR-MANGUE Studio · Research software by GEOTAM, UFMA</span><span><a href="https://github.com/oceanpep/br-mangue-studio/blob/main/docs/MODEL_DOCUMENTATION_EN.md" target="_blank" rel="noopener">Documentation</a> · <a href="downloads.html">Downloads</a> · <a href="https://github.com/oceanpep/br-mangue-studio">Source code</a> · <a href="https://doi.org/10.5281/zenodo.23509308">Citation</a></span></div></footer>
+  <script src="assets/citation.js" defer></script>
+  <footer class="site-footer"><div class="container footer-wrap"><span>BR-MANGUE Studio · Research software by GEOTAM, UFMA</span><span><a href="https://github.com/oceanpep/br-mangue-studio/blob/main/docs/MODEL_DOCUMENTATION_EN.md" target="_blank" rel="noopener">Documentation</a> · <a href="downloads.html">Downloads</a> · <a href="https://github.com/oceanpep/br-mangue-studio">Source code</a> · <a href="#citation">Citation</a></span></div></footer>
 </body>
 </html>
